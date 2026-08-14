@@ -6,6 +6,12 @@ Este trabalho tem como objetivo integrar de forma prática os conceitos de **Arq
 
 ---
 
+## 📌 Grupos
+
+Esse trabalho poderá ser feito em grupos de 3 pessoas.
+
+---
+
 ## 🛠️ Parte 1: Arquitetura de Serviços e Aplicação (CRUD de Produtos)
 
 A infraestrutura do ecossistema de aplicação será orquestrada via Docker Compose e conterá **4 serviços**:
